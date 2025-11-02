@@ -1,0 +1,83 @@
+[
+  {
+    "licensePlate": "ABC-123",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "DEF-456",
+    "status": "IN_USE"
+  },
+  {
+    "licensePlate": "GHI-789",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "JKL-012",
+    "status": "MAINTENANCE"
+  },
+  {
+    "licensePlate": "MNO-345",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "PQR-678",
+    "status": "IN_USE"
+  },
+  {
+    "licensePlate": "STU-901",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "VWX-234",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "YZA-567",
+    "status": "IN_USE"
+  },
+  {
+    "licensePlate": "BCD-890",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "EFG-111",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "HIJ-222",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "KLM-333",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "NOP-444",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "QRS-555",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "TUV-666",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "WXY-777",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "ZAB-888",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "CDE-999",
+    "status": "AVAILABLE"
+  },
+  {
+    "licensePlate": "FGH-000",
+    "status": "AVAILABLE"
+  }
+]
+
